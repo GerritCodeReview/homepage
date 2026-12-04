@@ -18,9 +18,22 @@ Please refer to the [list of maintainers' keys](/public-keys.html).
 The support status of all recent Gerrit versions is
 [summarized here](https://www.gerritcodereview.com/support.html#supported-versions).
 
-## 3.15 (in development)
+## 3.15
 
+* AI Review in Change Metadata
+* Agent Chat Updates
+* Committing Files to a Branch via REST API
+* Production-ready support for Git `reftable` storage
+* Faster Change Screen
+* Submit Requirement Templates
+* Rich Markdown Diff
+* Searching Changes
+* OAuth Tokens Lifecycle
+* Stale Change Index Recovery
+* Shared Index Location
 * Java 25
+
+[Release notes for Gerrit 3.15](/3.15.html)
 
 ## 3.14
 
