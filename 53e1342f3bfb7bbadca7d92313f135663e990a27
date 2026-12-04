@@ -18,6 +18,23 @@
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "489dc125_4c78bf2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010788
+      },
+      "writtenOn": "2026-12-04T19:46:14Z",
+      "side": 1,
+      "message": "Sorry I should remember to come more often on Gerrit-review.\n\nMarkdown allows whitespaces inside URL statements, they get stripped upon rendering and I have confirmed with Jekyll.\n\nI\u0027ll send a new patchset to address the merge conflict with `pages/site/releases/3.12.md`.",
+      "revId": "53e1342f3bfb7bbadca7d92313f135663e990a27",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7924c566_50eb463b",
@@ -31,6 +48,30 @@
       "writtenOn": "2026-04-01T22:20:24Z",
       "side": 1,
       "message": "Sorry, missed this before. I don\u0027t think this works with the line break. Can you check it locally?",
+      "range": {
+        "startLine": 169,
+        "startChar": 5,
+        "endLine": 170,
+        "endChar": 63
+      },
+      "revId": "53e1342f3bfb7bbadca7d92313f135663e990a27",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f8ea9d5_980208e8",
+        "filename": "pages/site/releases/3.11.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1010788
+      },
+      "writtenOn": "2026-12-04T19:46:14Z",
+      "side": 1,
+      "message": "Thanks for having flagged it.   **It works!**\n\nI have tested it locally:\n\n`bundle exec jekyll serve`\n\nHead to http://127.0.0.1:4000/3.11.html#security-fixes\n\nClicked the `auth.cookeHttpOnly` link and that successfully bring me to https://gerrit-documentation.storage.googleapis.com/Documentation/3.11.0/config-gerrit.html#auth.cookieHttpOnly",
+      "parentUuid": "7924c566_50eb463b",
       "range": {
         "startLine": 169,
         "startChar": 5,
@@ -64,6 +105,30 @@
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "86efbdf2_a61ecbc1",
+        "filename": "pages/site/releases/3.11.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1010788
+      },
+      "writtenOn": "2026-12-04T19:46:14Z",
+      "side": 1,
+      "message": "I have confirmed it is working and the white spaces are stripped 😊",
+      "parentUuid": "7465ed23_e79dbc3d",
+      "range": {
+        "startLine": 263,
+        "startChar": 28,
+        "endLine": 265,
+        "endChar": 63
+      },
+      "revId": "53e1342f3bfb7bbadca7d92313f135663e990a27",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "26276511_a5b4f5bd",
@@ -87,6 +152,30 @@
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9ebc34d_a0e97dfb",
+        "filename": "pages/site/releases/3.11.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 778,
+      "author": {
+        "id": 1010788
+      },
+      "writtenOn": "2026-12-04T19:46:14Z",
+      "side": 1,
+      "message": "I have confirmed this one work as well.",
+      "parentUuid": "26276511_a5b4f5bd",
+      "range": {
+        "startLine": 777,
+        "startChar": 1,
+        "endLine": 778,
+        "endChar": 68
+      },
+      "revId": "53e1342f3bfb7bbadca7d92313f135663e990a27",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80d88cad_bfc7f77e",
@@ -100,6 +189,30 @@
       "writtenOn": "2026-04-01T22:20:24Z",
       "side": 1,
       "message": "line break",
+      "range": {
+        "startLine": 818,
+        "startChar": 4,
+        "endLine": 819,
+        "endChar": 48
+      },
+      "revId": "53e1342f3bfb7bbadca7d92313f135663e990a27",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3329e10_a03e3acb",
+        "filename": "pages/site/releases/3.11.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1010788
+      },
+      "writtenOn": "2026-12-04T19:46:14Z",
+      "side": 1,
+      "message": "Ditto, confirmed to be working",
+      "parentUuid": "80d88cad_bfc7f77e",
       "range": {
         "startLine": 818,
         "startChar": 4,
