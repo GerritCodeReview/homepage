@@ -51,6 +51,24 @@
       "message": "Thank you for the review and I realized the V+1 was to let me submit the change (on our Gerrit we do a CR+2 and let CI submit the change after changes have passed, so I am not used to submit changes :b ).",
       "revId": "a31ef014703d7dbd4700a0ba2243c3558dce98a5",
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bd84df9_50e3299b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002666
+      },
+      "writtenOn": "2026-12-10T22:45:33Z",
+      "side": 1,
+      "message": "No, there\u0027s no presubmit CI. I have some WIP changes that would add it, but haven\u0027t landed them yet.",
+      "parentUuid": "1f3c8748_4c6d537a",
+      "revId": "a31ef014703d7dbd4700a0ba2243c3558dce98a5",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     }
   ],
   "submitRequirementResults": [
