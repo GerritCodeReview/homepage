@@ -20,7 +20,7 @@ from tqdm import tqdm
 
 
 BRANCHES = ["master"] + [
-    f"stable-{version}" for version in ["3.14", "3.13", "3.12"]
+    f"stable-{version}" for version in ["3.15", "3.14", "3.13"]
 ]
 CI = "https://gerrit-ci.gerritforge.com"
 GERRIT = "https://gerrit-review.googlesource.com"
