@@ -69,7 +69,7 @@ The support status of all recent Gerrit versions is
 
 [Release notes for Gerrit 3.13](/3.13.html)
 
-## 3.12
+## 3.12 (EOL)
 
 * Dropped support for Java 17
 
